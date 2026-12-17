@@ -26,6 +26,7 @@ results/*.log
 *.pkl
 docs/slides/*
 !docs/slides/slides.tex
+!docs/slides/build_deck.js
 *.aux
 *.log
 *.fdb_latexmk
@@ -35,3 +36,5 @@ docs/slides/*
 *.snm
 *.toc
 *.out
+audio/
+video/
